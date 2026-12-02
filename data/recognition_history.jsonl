@@ -1,0 +1,3 @@
+{"time": "2026-10-25T14:06:05", "event": "greeting", "customer_id": "KH002", "name": "KH002", "score": 0.6251832842826843, "detail": ""}
+{"time": "2026-10-26T01:02:06", "event": "greeting", "customer_id": "KH002", "name": "KH002", "score": 0.6251832842826843, "detail": ""}
+{"time": "2026-10-26T01:05:00", "event": "greeting", "customer_id": "KH001", "name": "KH001", "score": 0.83026123046875, "detail": ""}

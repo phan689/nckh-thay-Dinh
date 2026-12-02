@@ -1,0 +1,23 @@
+{
+  "KH001": {
+    "customer_id": "KH001",
+    "name": "",
+    "phone": "",
+    "note": "Khách đã có embedding từ dữ liệu ban đầu",
+    "created_at": "2026-10-25T14:01:27"
+  },
+  "KH002": {
+    "customer_id": "KH002",
+    "name": "",
+    "phone": "",
+    "note": "Khách đã có embedding từ dữ liệu ban đầu",
+    "created_at": "2026-10-25T14:01:27"
+  },
+  "KH003": {
+    "customer_id": "KH003",
+    "name": "",
+    "phone": "",
+    "note": "Khách đã có embedding từ dữ liệu ban đầu",
+    "created_at": "2026-10-25T14:01:27"
+  }
+}
